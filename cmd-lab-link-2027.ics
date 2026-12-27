@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CMD Lab//Annual Performance 2027//ZH
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:link-2027@cmdlab-eduhk.github.io
+DTSTAMP:20261227T170000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:聲繫 LINK — CMD Lab Annual Performance 2027
+LOCATION:沙田大會堂文娛廳 / Cultural Activities Hall\, Sha Tin Town
+  Hall
+DESCRIPTION:開場時間稍後公布。Start time to be announced.\nhttps:/
+ /cmdlab-eduhk.github.io/ap2027/
+URL:https://cmdlab-eduhk.github.io/ap2027/
+TRANSP:TRANSPARENT
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
