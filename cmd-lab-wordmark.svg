@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 160" role="img" aria-labelledby="title">
+  <title id="title">Contemporary Music and Digital Instrument Lab</title>
+  <g fill="none" stroke="#00d084" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M35 118 L130 38"/>
+    <path d="M88 73 L130 118"/>
+  </g>
+  <g fill="#ffffff" stroke="#00d084" stroke-width="6">
+    <rect x="23" y="106" width="24" height="24"/>
+    <rect x="118" y="26" width="24" height="24"/>
+    <rect x="118" y="106" width="24" height="24"/>
+  </g>
+  <text x="165" y="96" fill="#07110e" font-family="Arial, sans-serif" font-size="23" font-weight="700">Contemporary Music and Digital Instrument Lab</text>
+</svg>
