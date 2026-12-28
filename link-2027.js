@@ -294,10 +294,19 @@
       }
       hum(pX,pY,pEnd,narrow?edge-5:pX-pic.right-8,(details.top-pEnd)*.62);
       const sign = narrow ? 1 : -1;
-      const t = mix(arrival(pEnd),arrival(vY),.48);
+      const clear = title.top-12;
+      const t = mix(arrival(pEnd),arrival(narrow ? clear : vY),.48);
       const lift = Math.min(1,(details.top-pEnd)/80,(vY-details.top)/80);
       add(stack.left+w*(narrow ? .68 : .21)+sign*fan(t)*.035*w,details.top+fan(t)*10,0,49*lift,t);
-      add(vX,vY,0,Math.min(36,(vY-details.top)*.46),arrival(vY));
+      // On stacked layouts finish the bend above the heading. Keep the
+      // last stretch in the gutter even if the title wraps.
+      if (narrow) {
+        const run = (vY-clear)/3;
+        add(vX,clear,0,32,arrival(clear),run);
+        add(vX,vY,0,run,arrival(vY));
+      } else {
+        add(vX,vY,0,Math.min(36,(vY-details.top)*.46),arrival(vY));
+      }
       let previous = vY;
       for (const row of rows) {
         hum(vX,previous,row.middle,narrow?edge-5:list.left-vX-8);
