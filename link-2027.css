@@ -172,3 +172,18 @@ footer a {gap:8px;min-height:44px}
   h1 {font-size:clamp(96px,min(10.2vw,17.4svh),157px);margin-block:4svh}
   .actions {margin-top:clamp(21px,4svh,36px)}
 }
+
+/* The same strand runs through the page, in the gutters between sections. */
+.with-thread main {position:relative;isolation:isolate}
+.with-thread .cover,.with-thread .programme {border-bottom-color:transparent}
+.sound-thread {position:absolute;inset:0;display:block;width:100%;height:100%;pointer-events:none;overflow:hidden;z-index:2}
+.sound-thread .voice {fill:none;stroke:url(#thread-ink);stroke-linecap:round;stroke-width:1.9}
+.sound-thread .harmonic {stroke-width:.9;opacity:.68}
+.sound-thread .cue {fill:var(--blue);stroke:var(--paper);stroke-width:2.5}
+.sound-thread .tip {fill:var(--blue);stroke:#2549f125;stroke-width:9}
+@media (max-width:800px) {
+  .with-thread .programme,.with-thread .visit {padding-inline-start:clamp(12px,3vw,22px)}
+  .with-thread .programme {padding-block:66px}
+  .with-thread .visit {padding-top:66px}
+  .sound-thread .harmonic {stroke-width:.78;opacity:.62}
+}
