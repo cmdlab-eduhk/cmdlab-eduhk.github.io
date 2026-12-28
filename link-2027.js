@@ -137,7 +137,11 @@
     const details = box(visit);
     const list = box(visit.querySelector("dl"));
     const title = box(document.getElementById("details-heading"));
-    const labels = [...visit.querySelectorAll("dt")].map(box);
+    // The grid stretches each dt to the height of its entire details row.
+    // Align the point with the text in the active language instead.
+    const labels = [...visit.querySelectorAll("dt")].map(dt =>
+      box(dt.querySelector('[lang="' + root.lang + '"]') || dt)
+    );
     const w = stack.right-stack.left;
     const edge = story.left / 2;
     const pX = narrow ? edge : (pic.right + story.left)/2;
@@ -252,7 +256,9 @@
   }
 
   function paintThread() {
-    const progress = reduce.matches || !maxScroll ? 1 : Math.min(1, Math.max(0,window.scrollY/maxScroll));
+    // scrollHeight rounds to whole pixels, while scrollY may be fractional.
+    const atEnd = maxScroll - window.scrollY < 1;
+    const progress = reduce.matches || !maxScroll || atEnd ? 1 : Math.max(0, window.scrollY/maxScroll);
     let active = null;
     for (const span of spans) {
       const amount = Math.max(0, Math.min(1,(progress-span.start)/(span.end-span.start)));
